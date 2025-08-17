@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_master_item">
+    <sys_sg_master_item action="INSERT_OR_UPDATE">
+        <condition_order/>
+        <datasource_table>alm_asset</datasource_table>
+        <datasource_table_condition/>
+        <embedded_screen display_value="Asset Form Screen">6286262bc3d32210357c7205e401312d</embedded_screen>
+        <item_view/>
+        <name>Asset master_item</name>
+        <sys_class_name>sys_sg_master_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-17 19:20:25</sys_created_on>
+        <sys_id>ee86262bc3d32210357c7205e4013130</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Asset master_item</sys_name>
+        <sys_package display_value="PDI" source="0ac5a6e3c3d32210357c7205e4013114">0ac5a6e3c3d32210357c7205e4013114</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="PDI">0ac5a6e3c3d32210357c7205e4013114</sys_scope>
+        <sys_update_name>sys_sg_master_item_ee86262bc3d32210357c7205e4013130</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-17 19:20:25</sys_updated_on>
+        <use_view_config>true</use_view_config>
+        <view_config display_value="Asset List Screen View Config">5686eea7c3d32210357c7205e40131c1</view_config>
+    </sys_sg_master_item>
+</record_update>

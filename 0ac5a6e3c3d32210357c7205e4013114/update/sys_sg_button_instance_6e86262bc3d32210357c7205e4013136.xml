@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_button_instance">
+    <sys_sg_button_instance action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <button display_value="Delete Swipe (Asset)">6286262bc3d32210357c7205e4013134</button>
+        <color_theme/>
+        <description/>
+        <disable_offline>false</disable_offline>
+        <field_name/>
+        <icon/>
+        <label>Delete</label>
+        <location>leading_swipe</location>
+        <name>Delete (Asset)</name>
+        <order/>
+        <parent>ee86262bc3d32210357c7205e4013130</parent>
+        <parent_table>sys_sg_master_item</parent_table>
+        <sys_class_name>sys_sg_button_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-17 19:20:25</sys_created_on>
+        <sys_id>6e86262bc3d32210357c7205e4013136</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Delete (Asset)</sys_name>
+        <sys_package display_value="PDI" source="0ac5a6e3c3d32210357c7205e4013114">0ac5a6e3c3d32210357c7205e4013114</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="PDI">0ac5a6e3c3d32210357c7205e4013114</sys_scope>
+        <sys_update_name>sys_sg_button_instance_6e86262bc3d32210357c7205e4013136</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-17 19:20:25</sys_updated_on>
+        <table/>
+    </sys_sg_button_instance>
+    <sys_translated_text action="delete_multiple" query="documentkey=6e86262bc3d32210357c7205e4013136"/>
+</record_update>
